@@ -1,0 +1,262 @@
+/* estilos.css simplificado */
+
+/* Reseteo básico */
+* {
+  margin: 0; /* Quitar espacios por defecto */
+  padding: 0; /* Quitar rellenos por defecto */
+  box-sizing: border-box; /* Incluir padding dentro del ancho */
+}
+
+/* Estilo general del cuerpo */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Tipografía clara y común */
+  background: #f4f9f4; /* Fondo suave */
+  color: #2d3a2d; /* Color texto oscuro */
+  line-height: 1.6; /* Altura línea para mejor lectura */
+  padding-top: 110px; /* Espacio para menu fijo */
+}
+
+/* Cabecera fija */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px; /* altura fija del header */
+  background-color: #f8f8f8;
+  border-bottom: 2px solid #bbb;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+
+/* Título en header */
+header h1 {
+  font-size: 2.5rem; /* Tamaño grande */
+  text-shadow: 1px 1px 2px #1a301a; /* Sombra para destacar */
+}
+
+/* Logo control tamaño */
+header img.logo {
+  max-width: 120px; /* No muy grande */
+  height: auto; /* Proporción mantenida */
+  display: block;
+  margin-top: 22px;
+  margin-left: 68%;
+}
+
+/* Menú navegación fijo */
+nav {
+  position: fixed;
+  top: 50px; /* justo debajo del header con altura 60px */
+  left: 0;
+  width: 100%;
+  height: 50px; /* altura fija del nav */
+  background-color: #4a8954;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+}
+
+
+/* Lista horizontal de menú */
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0 auto;
+  padding: 0;
+  width: fit-content; /* solo el ancho de los items */
+}
+
+
+/* Items del menú */
+nav li {
+  margin: 0;
+}
+
+/* Links del menú */
+nav a {
+  color: white; /* Blanco */
+  font-weight: 600; /* Negrita */
+  padding: 1rem 1.5rem; /* Área clicable */
+  text-decoration: none; /* Sin subrayado */
+  display: block; /* Para padding */
+  transition: background-color 0.3s ease; /* Transición suave */
+}
+
+/* Efecto hover en links */
+nav a:hover,
+nav a:focus {
+  background-color: #3a6f3d; /* Verde más oscuro */
+}
+
+/* Contenedor principal */
+main {
+  display: flex; /* Flex para layout */
+  max-width: 1200px; /* Máximo ancho */
+  margin: 2rem auto; /* Centramos y con margen vertical */
+  gap: 2rem; /* Espacio entre elementos */
+  padding: 0 1rem; /* Padding para separarlo de borde */
+}
+
+/* Contenido principal */
+.content {
+  flex: 3; /* Ocupa 3 partes */
+}
+
+/* Artículos */
+.content article {
+  background: white; /* Fondo blanco */
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+}
+
+/* Títulos artículos */
+.content article h2 {
+  margin-top: 0;
+  color: #2a5d34; /* Verde oscuro */
+}
+
+/* Imágenes en artículos */
+.content article img {
+  max-width: 100%; /* Adaptable */
+  height: auto;
+  border-radius: 6px;
+}
+
+/* Párrafos en artículos */
+.content article p {
+  margin-bottom: 1rem;
+}
+
+/* Aside (barra lateral) */
+aside {
+  flex: 1; /* Ocupa 1 parte */
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  margin-left: 1rem; /* Separación izquierda */
+  height: fit-content;
+  
+}
+
+/* Títulos en aside */
+aside h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #2a5d34;
+  padding-bottom: 0.3rem;
+  color: #2a5d34;
+  margin-bottom: 1rem;
+}
+
+/* Listas en aside */
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Items lista aside */
+aside ul li {
+  margin: 0.6rem 0;
+}
+
+/* Enlaces aside */
+aside ul li a {
+  text-decoration: none;
+  color: #3a6f3d;
+  font-weight: 500;
+}
+
+/* Hover en enlaces aside */
+aside ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Testimonios */
+section.testimonios {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Título testimonios */
+section.testimonios h2 {
+  color: #2a5d34;
+}
+
+/* Contenido testimonios */
+section.testimonios article {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+}
+
+/* Texto en blockquote */
+section.testimonios blockquote {
+  font-style: italic;
+  color: #555;
+  margin: 0 0 0.5rem 0;
+}
+
+/* Autor testimonios */
+section.testimonios p {
+  font-weight: 600;
+  text-align: right;
+  margin: 0;
+}
+
+/* Footer con contacto y redes lado a lado con mapa */
+
+footer {
+  background-color: #098422;
+  color: white;
+  padding: 1.5rem 2rem;
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Contenedor para contacto y redes en columna */
+.footer-contactos-y-redes {
+  display: flex;
+  flex-direction: column; /* Apila vertical */
+  gap: 5rem; /* Espacio entre contacto y redes */
+  flex: 1 1 300px; /* flex-grow y shrink con base 300px */
+  margin-bottom: 1rem;
+}
+
+
+/* Div de redes sociales alineado al margen izquierdo */
+.redes-sociales {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: flex-start;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+/* Tamaño iconos redes */
+.redes-sociales a img {
+  width: 70px;
+  height: 50px;
+}
+
+/* Mapa ocupando el resto */
+.footer-mapa {
+  flex: 1 1 300px;
+  margin-bottom: 1rem;
+}
+
+
